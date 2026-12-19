@@ -1,5 +1,10 @@
 # BattleBrain Production Deployment
 
+> [!NOTE]
+> **Retired (2026-12-19):** the public deployment at `uofa.ink/battlebrain/` has been shut down and removed
+> from the server, and `uofa.ink` itself expires on 2027-01-16. The steps below are kept for reference only.
+> The deploy workflow on `main` will now stop with "Missing git repository", because the app directory is gone.
+
 This guide deploys BattleBrain under `https://uofa.ink/battlebrain/...` with:
 - frontend served by Nginx at `/battlebrain`
 - backend running on a dedicated local port (`4300`, no conflict with existing apps)
